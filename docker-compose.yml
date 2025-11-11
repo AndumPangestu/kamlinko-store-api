@@ -44,7 +44,7 @@ services:
         container_name: be-redis
         restart: unless-stopped
         ports:
-            - "6380:6379"
+            - "6388:6379"
         networks:
             - laravel-network
         volumes:
